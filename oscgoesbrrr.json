@@ -5,9 +5,9 @@
     "autoupdate": {
         "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v$version/OscGoesBrrr-windows-setup-$version.exe#/dl.7z"
     },
-    "version": "2.1.30",
-    "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.30/OscGoesBrrr-windows-setup-2.1.30.exe#/dl.7z",
-    "hash": "9ebab919a3149200e1991a2dea4115552810802e89ef1c1ad80e3a8375de1211",
+    "version": "2.1.36",
+    "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.36/OscGoesBrrr-windows-setup-2.1.36.exe#/dl.7z",
+    "hash": "4e1c2c1ca0d322ee21f64a5c415ee61ade9ff8b569f5d90e57680997a3693c72",
     "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Force -Recurse"

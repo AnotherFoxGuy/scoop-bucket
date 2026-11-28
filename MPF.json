@@ -3,11 +3,11 @@
         "github": "https://github.com/SabreTools/MPF"
     },
     "autoupdate": {
-        "url": "https://github.com/SabreTools/MPF/releases/download/$version/MPF.UI_$version_net10.0-windows_win-x64_release.zip"
+        "url": "https://github.com/SabreTools/MPF/releases/download/$version/MPF.UI_$version_net11.0-windows_win-x64_release.zip"
     },
-    "version": "3.11.1",
-    "url": "https://github.com/SabreTools/MPF/releases/download/3.11.1/MPF.UI_3.11.1_net10.0-windows_win-x64_release.zip",
-    "hash": "82c1858e329b5b6aff5712b97ba8005cf242e38218267f7d501564982cb2abc3",
+    "version": "3.12.0",
+    "url": "https://github.com/SabreTools/MPF/releases/download/3.12.0/MPF.UI_3.12.0_net11.0-windows_win-x64_release.zip",
+    "hash": "cec673cca322fea4197b5c695a3268165ba65a9842cc152df11b9a8cee671ffd",
     "shortcuts": [
         [
             "MPF.exe",

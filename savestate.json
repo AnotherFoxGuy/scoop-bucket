@@ -5,9 +5,9 @@
     "autoupdate": {
         "url": "https://github.com/Matteo842/SaveState/releases/download/v$version/SaveState_v$version_Win.zip"
     },
-    "version": "3.2.1",
-    "url": "https://github.com/Matteo842/SaveState/releases/download/v3.2.1/SaveState_v3.2.1_Win.zip",
-    "hash": "359bb46d7dd6447359687b1047bec4e7dd809dac32976b86e2dbb2757f196140",
+    "version": "3.3",
+    "url": "https://github.com/Matteo842/SaveState/releases/download/v3.3/SaveState_v3.3_Win.zip",
+    "hash": "55c1b1781a4d890b03228d9bbf9cfb547654dc621a560782417d7b7cef82fbb9",
     "shortcuts": [
         [
             "SaveState.exe",
